@@ -1,0 +1,14 @@
+all: compile run
+ 
+
+compile:
+	chcp 65001
+	make
+	javac model/*.java MainDrive.java
+
+run:
+	java MainDrive
+
+clean:
+	rm -rf model/*.class *.class
+	del /s /q *.class
